@@ -1,0 +1,13 @@
+{
+  "fail_to_pass": [
+    "tests/test_text.py::test_word_freq"
+  ],
+  "pass_to_pass": [
+    "tests/test_text.py::test_palindrome_false",
+    "tests/test_text.py::test_palindrome_true",
+    "tests/test_text.py::test_parse_kv",
+    "tests/test_text.py::test_parse_kv_empty",
+    "tests/test_text.py::test_slugify_basic",
+    "tests/test_text.py::test_slugify_spaces_and_hyphens"
+  ]
+}
